@@ -1,0 +1,8 @@
+{
+  // Nur für Vorschauen der App-Fabrik. Die Testversion selbst läuft weiter über GitHub Pages.
+  "name": "hexland-vorschau",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".vorschau", "not_found_handling": "none" },
+  "workers_dev": true,
+  "preview_urls": true
+}
