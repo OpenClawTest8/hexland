@@ -20,7 +20,7 @@ self.addEventListener('fetch', (e) => {
     });
   e.respondWith(
     isPage
-      ? fromNet().catch(() => caches.match('/hexland/index.html'))
+      ? fromNet().catch(() => caches.match('/hexland/index.html').then((r) => (r && r.redirected ? new Response(r.body, { headers: r.headers }) : r)))
       : caches.match(e.request).then((hit) => hit || fromNet()),
   );
 });
