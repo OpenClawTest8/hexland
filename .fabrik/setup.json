@@ -5,6 +5,7 @@
   "einrichten": "in quellcode/hexland: npm ci && pip install --break-system-packages playwright",
   "bauen": "in quellcode/hexland: python3 pruefungen/bauen.py <ordner dieses Repositorys>",
   "pruefen": "in quellcode/hexland: python3 pruefungen/pruefen.py <ordner dieses Repositorys> --bilder /tmp/bilder",
+  "liveVergleich": "zusätzlich zu pruefen: --live <ordner mit dem Stand von main>, zum Beispiel git archive origin/main | tar -x -C /tmp/live",
   "version": "bauen.py zählt CACHE in sw.js hoch und schreibt .fabrik/quelle.json",
   "live": "https://openclawtest8.github.io/hexland/",
   "liveZweig": "main"
