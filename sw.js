@@ -1,5 +1,5 @@
 // Offline-Unterstützung: HTML immer zuerst aus dem Netz (damit Updates ankommen), sonst aus dem Cache. Kommt aus bauen.py, hier nicht ändern
-const CACHE = 'hexland-v15';
+const CACHE = 'hexland-v16';
 const APP = '/hexland/index.html';
 const TEXTE = ['/hexland/datenschutz.html', '/hexland/impressum.html'];
 // Rechtstexte haben einen eigenen Platz, mit und ohne .html und ohne Anhang wie ?x=1. Alles andere ist die App
